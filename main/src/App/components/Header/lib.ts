@@ -1,6 +1,6 @@
 export const BishopInfo = {
-    name: 'Bishop Mugleston',
-    phone: '(801) 367-0602',
+    name: 'Bishop Smith',
+    phone: '(801) 404-7052',
 };
 
 export const ExecutiveSecretaryInfo = {
@@ -9,7 +9,6 @@ export const ExecutiveSecretaryInfo = {
 };
 
 export const ActivityInfo = {
-    prayer: 'Sunday @ 8:00 PM',
     fhe: 'Monday @ 7:00 PM',
     game: 'Tuesday @ 7:00 PM',
     stake: 'Thursday @ 6:30 PM',
